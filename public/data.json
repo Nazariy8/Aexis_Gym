@@ -1,0 +1,233 @@
+{
+  "memberships": [
+    {
+      "id": "core",
+      "name": "CORE",
+      "tagline": "Базовий доступ до силової та кардіо-зон без прихованих умов.",
+      "monthlyPrice": 2400,
+      "annualMonthlyPrice": 1950,
+      "guestPasses": 1,
+      "ptSessions": 1,
+      "accessHours": "07:00 — 22:00",
+      "features": [
+        "Силова зона Z-01 та кардіо (1 800 м²)",
+        "1 вступна діагностика складу тіла InBody",
+        "1 гостьовий візит щомісяця",
+        "Індивідуальна шафка з NFC-доступом"
+      ]
+    },
+    {
+      "id": "apex",
+      "name": "APEX",
+      "tagline": "Повний цикл: групові сесії, контрастне відновлення та трекінг.",
+      "monthlyPrice": 3900,
+      "annualMonthlyPrice": 3200,
+      "highlight": true,
+      "guestPasses": 3,
+      "ptSessions": 2,
+      "accessHours": "06:00 — 23:30",
+      "features": [
+        "Безліміт на всі групові тренування та студії",
+        "Recovery Vault: фінська сауна 94°C та крижана купель 6°C",
+        "2 персональні сесії з тренером щомісяця",
+        "3 гостьові візити + заморозка до 30 днів",
+        "Щомісячний контроль прогресу InBody 970"
+      ]
+    },
+    {
+      "id": "obsidian",
+      "name": "OBSIDIAN",
+      "tagline": "Цілодобовий біометричний доступ 24/7 та приватний сервіс.",
+      "monthlyPrice": 6800,
+      "annualMonthlyPrice": 5600,
+      "guestPasses": 6,
+      "ptSessions": 6,
+      "accessHours": "24/7 Біометрія",
+      "features": [
+        "Доступ 24/7 у всі зони клубу",
+        "6 персональних тренувань щомісяця",
+        "Постійний власний локер і сервіс прання форми",
+        "Пріоритетний запис на класи та приватний лаунж",
+        "Необмежений Recovery Vault + кріотерапія"
+      ]
+    }
+  ],
+  "spaces": [
+    {
+      "code": "Z-01",
+      "name": "Зала важкої атлетики",
+      "subtitle": "IRON ARCHITECTURE",
+      "area": "920 м²",
+      "temp": "19°C",
+      "description": "Олімпійські помости Eleiko, калібровані диски, біомеханічні тренажери Prime і Watson. Приглушене спрямоване світло та акустичне поглинання.",
+      "equipment": ["Eleiko IWF", "Prime Fitness", "Watson Pro", "Rogue Monolift"]
+    },
+    {
+      "code": "Z-02",
+      "name": "Метаболічна арена",
+      "subtitle": "METABOLIC ARENA",
+      "area": "480 м²",
+      "temp": "18°C",
+      "description": "25-метрова спринт-доріжка з покриттям під сани, ергометри Concept2, Assault AirBike та відкритий простір для функціональної кондиції.",
+      "equipment": ["Concept2 Row & Ski", "Skillmill", "Sled Track 25m", "Assault Pro"]
+    },
+    {
+      "code": "Z-03",
+      "name": "Зона відновлення",
+      "subtitle": "RECOVERY VAULT",
+      "area": "360 м²",
+      "temp": "6°C / 94°C",
+      "description": "Контрастна терапія після навантажень: суха фінська сауна, крижані купелі з циркуляцією, інфрачервоні кабіни та тиха кімната декомпресії.",
+      "equipment": ["Cold Plunge 6°C", "Сауна 94°C", "Normatec 3", "Інфрачервона кабіна"]
+    }
+  ],
+  "classes": [
+    {
+      "id": "cls-1",
+      "title": "Barbell Lab: Базова техніка",
+      "category": "Сила",
+      "day": "Пн",
+      "time": "08:00",
+      "duration": 60,
+      "trainer": "Максим Коваль",
+      "zone": "Z-01",
+      "intensity": 3,
+      "spotsTotal": 12,
+      "spotsTaken": 9
+    },
+    {
+      "id": "cls-2",
+      "title": "Velocity HIIT 45",
+      "category": "Кондиція",
+      "day": "Пн",
+      "time": "18:30",
+      "duration": 45,
+      "trainer": "Аліна Савченко",
+      "zone": "Z-02",
+      "intensity": 3,
+      "spotsTotal": 16,
+      "spotsTaken": 13
+    },
+    {
+      "id": "cls-3",
+      "title": "Мобільність та декомпресія хребта",
+      "category": "Відновлення",
+      "day": "Вт",
+      "time": "09:30",
+      "duration": 50,
+      "trainer": "Дарина Мельник",
+      "zone": "Z-03",
+      "intensity": 1,
+      "spotsTotal": 14,
+      "spotsTaken": 7
+    },
+    {
+      "id": "cls-4",
+      "title": "Бокс: Техніка та кондиція",
+      "category": "Єдиноборства",
+      "day": "Вт",
+      "time": "19:00",
+      "duration": 60,
+      "trainer": "Тарас Бойко",
+      "zone": "Combat",
+      "intensity": 3,
+      "spotsTotal": 12,
+      "spotsTaken": 10
+    },
+    {
+      "id": "cls-5",
+      "title": "Гіпертрофія: Верх / Низ",
+      "category": "Сила",
+      "day": "Ср",
+      "time": "18:00",
+      "duration": 60,
+      "trainer": "Максим Коваль",
+      "zone": "Z-01",
+      "intensity": 2,
+      "spotsTotal": 10,
+      "spotsTaken": 6
+    },
+    {
+      "id": "cls-6",
+      "title": "Дихальний протокол і холод",
+      "category": "Відновлення",
+      "day": "Чт",
+      "time": "08:30",
+      "duration": 45,
+      "trainer": "Дарина Мельник",
+      "zone": "Z-03",
+      "intensity": 1,
+      "spotsTotal": 10,
+      "spotsTaken": 8
+    },
+    {
+      "id": "cls-7",
+      "title": "Metcon Engine 50",
+      "category": "Кондиція",
+      "day": "Чт",
+      "time": "19:15",
+      "duration": 50,
+      "trainer": "Аліна Савченко",
+      "zone": "Z-02",
+      "intensity": 3,
+      "spotsTotal": 16,
+      "spotsTaken": 11
+    },
+    {
+      "id": "cls-8",
+      "title": "Муай Тай: Робота в парах",
+      "category": "Єдиноборства",
+      "day": "Пт",
+      "time": "18:30",
+      "duration": 60,
+      "trainer": "Тарас Бойко",
+      "zone": "Combat",
+      "intensity": 2,
+      "spotsTotal": 12,
+      "spotsTaken": 8
+    },
+    {
+      "id": "cls-9",
+      "title": "Суботній атлетичний клуб",
+      "category": "Кондиція",
+      "day": "Сб",
+      "time": "11:00",
+      "duration": 75,
+      "trainer": "Аліна Савченко",
+      "zone": "Z-02",
+      "intensity": 3,
+      "spotsTotal": 20,
+      "spotsTaken": 15
+    }
+  ],
+  "trainers": [
+    {
+      "code": "01",
+      "name": "Максим Коваль",
+      "role": "Керівник силового напрямку",
+      "specialty": "Пауерліфтинг, біомеханіка руху, силова періодизація",
+      "experience": "9 років"
+    },
+    {
+      "code": "02",
+      "name": "Аліна Савченко",
+      "role": "Тренерка з кондиції",
+      "specialty": "HYROX, функціональна витривалість, метаболічний тренінг",
+      "experience": "7 років"
+    },
+    {
+      "code": "03",
+      "name": "Тарас Бойко",
+      "role": "Директор напрямку єдиноборств",
+      "specialty": "Бокс, Муай Тай, швидкісно-силова підготовка",
+      "experience": "11 років"
+    },
+    {
+      "code": "04",
+      "name": "Дарина Мельник",
+      "role": "Спеціалістка з відновлення",
+      "specialty": "Мобільність суглобів, дихальні протоколи, реабілітація",
+      "experience": "6 років"
+    }
+  ]
+}

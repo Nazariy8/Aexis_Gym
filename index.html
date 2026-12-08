@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="uk" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AEXIS — Атлетичний клуб у Києві</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta
+      name="description"
+      content="AEXIS — архітектурний атлетичний клуб у Києві. Силові зони Eleiko, метаболічна арена, Recovery Vault, конструктор тренувань та цифровий абонемент."
+    />
+    <meta name="theme-color" content="#08080c" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="uk_UA" />
+    <meta property="og:site_name" content="AEXIS" />
+    <meta property="og:title" content="AEXIS — Атлетичний клуб та простір відновлення" />
+    <meta
+      property="og:description"
+      content="1 800 м² тренувального простору, ліміт 400 резидентів, конструктор тижневого плану та цифровий абонемент."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AEXIS — Атлетичний клуб" />
+    <meta
+      name="twitter:description"
+      content="Сила, витривалість та контрастне відновлення у Києві."
+    />
+
+    <!-- Parallel preload of local mock JSON to break critical request waterfall -->
+    <link rel="preload" href="/data.json" as="fetch" crossorigin="anonymous" />
+
+    <!-- Non-render-blocking Native Cyrillic Fonts: Unbounded + Onest + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Onest:wght@400;500;600&family=Unbounded:wght@700;800&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Onest:wght@400;500;600&family=Unbounded:wght@700;800&display=swap"
+      />
+    </noscript>
+  </head>
+  <body class="antialiased selection:bg-violet-600 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

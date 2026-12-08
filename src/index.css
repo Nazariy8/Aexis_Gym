@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Unbounded", "Onest", sans-serif;
+  --font-sans: "Onest", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  --bg: #f4f3f7;
+  --bg-panel: #ffffff;
+  --bg-muted: #e8e5f0;
+  --border: #d5d0e3;
+  --border-strong: #13111a;
+  --fg: #100e17;
+  --fg-muted: #554f68;
+  --accent: #6d28d9;
+  --accent-hover: #5b21b6;
+  --accent-text: #5b21b6;
+  --accent-ink: #ffffff;
+  --accent-tint: rgba(109, 40, 217, 0.08);
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #08080c;
+  --bg-panel: #0e0d14;
+  --bg-muted: #161421;
+  --border: #232033;
+  --border-strong: #a78bfa;
+  --fg: #f3f1fa;
+  --fg-muted: #948ea8;
+  --accent: #7c3aed;
+  --accent-hover: #8b5cf6;
+  --accent-text: #c4b5fd;
+  --accent-ink: #ffffff;
+  --accent-tint: rgba(124, 58, 237, 0.14);
+  color-scheme: dark;
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--bg);
+  color: var(--fg);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  overflow-x: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+/* Subtle architectural blueprint lines for selected surfaces */
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, var(--border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Focus visibility for accessibility (Lighthouse A11y) */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
